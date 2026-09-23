@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c4ec5cc63c57eff29de8357c",
+  "owner": "yvwunsfuc",
+  "repo": "page-d7a70c044fb293f78f2ce5ba",
+  "title": "心如雪(The)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d7a70c044fb293f78f2ce5ba",
+      "a": "心如雪(The)",
+      "b": "2027官方最新地址导航",
+      "entity": "心如雪(The)",
+      "brand": "心如雪(The)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8058491e8c1d2f098ea7ed0b49d6b2b68a8ac10a3129d0cb108144d8f481e2c5",
+      "content": {
+        "primary_entity": "心如雪(The)",
+        "keyword1": "心如雪(The)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，围绕跨区域访问场景提供基础版、旗舰版、团队版三档订阅，月付与年付价格清晰，流量与在线设备数按套餐区分。客户端支持按设备类型选择，订阅通过配置文档导入，适配过程不依赖复杂操作。",
+          "AI_HERO_SUBTITLE": "心如雪(The) 跨区域加速订阅",
+          "AI_HERO_INTRO": "心如雪(The) 提供按月与按年计费的加速订阅服务，覆盖基础版到团队版三档方案，满足个人多设备、家庭共享与小团队协作等使用场景，用户可根据设备数量与流量需求选择适配套餐。",
+          "AI_VISUAL_TITLE": "心如雪(The) 订阅选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人至团队",
+          "AI_HIGHLIGHT_2": "按设备数量灵活选择订阅",
+          "AI_HIGHLIGHT_3": "年付方案降低长期使用成本",
+          "AI_FEATURES_TITLE": "套餐与设备匹配要点",
+          "AI_FEATURES_INTRO": "依据设备数量、月流量消耗与订阅周期挑选套餐，减少资源浪费。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台、旗舰版 5 台、团队版 20 台设备同时在线，先统计常用终端数量再对应选出合适档位。",
+          "AI_FEATURE_TITLE_2": "按流量定档位",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB，轻度浏览与高频流媒体所需流量差异明显。",
+          "AI_FEATURE_TITLE_3": "年付周期更划算",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期稳定使用可优先考虑按年订阅。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端类型，安装后按配置文档导入订阅即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，按流量和在线设备数拉开差距。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "从选择服务到完成订阅导入，按顺序操作即可。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_1": "结合设备数量与月流量需求，在基础版、旗舰版与团队版之间确定订阅版本。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_2": "查看所用系统支持的客户端类型，核对客户端版本与运行环境是否匹配。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "依照对应客户端文档完成订阅导入，检查在线设备数量是否在套餐范围内。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐轻松连接",
+          "AI_CLOSING_TEXT": "根据常用设备与流量习惯选定档位，参照客户端文档完成订阅导入即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。按人数和月流量估算即可，轻度选基础版，常用流媒体选旗舰版，团队协作选团队版。",
+          "AI_FAQ_ANSWER_2": "基础版设备上限 3 台，旗舰版 5 台，团队版 20 台。可在手机、平板与电脑上分别配置，超出上限时升级套餐或减少同时在线设备即可。",
+          "AI_FAQ_ANSWER_3": "基础版解锁基础流媒体；旗舰版支持全节点原生流媒体解锁，并针对游戏做 IPLC 专线优化；团队版提供 VIP 专属高带宽节点，适合高流量场景。",
+          "AI_FAQ_ANSWER_4": "年付比月付节省明显：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。长期使用建议直接选年付，短期体验可先按月付费。",
+          "AI_FAQ_ANSWER_5": "订阅导入方式取决于所选客户端，Clients 部分按设备列出了对应的客户端名称，配置订阅时参照客户端文档中的导入步骤操作即可。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "不同套餐在流媒体和游戏上有什么区别？",
+          "AI_FAQ_QUESTION_4": "月付和年付如何取舍？",
+          "AI_FAQ_QUESTION_5": "订阅怎么导入到客户端？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xiegangrc.cn",
+    "host": "xiegangrc.cn"
+  },
+  "file_hashes": {
+    "index.html": "08e18c09eaec5ee7ccfc290f539f10bcfa5e0b9fe5bb31a5140e7b991bf9d478",
+    "sitemap.xml": "7ce1ed4f0b6e392c3569445401cd11ef0a46d0e85ea366c8197d1e0eaf046485",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8d5ff98063eb0ced3ef4f8014fd36210a0574b794eee8f48b7585e29229c0b2c",
+    "robots.txt": "dc1fd9b2f2d3b4dc48016a3c217cf147676a8d29e08ee74b2de4763f8b783f85",
+    "2ed63ae4a6be69c97a59d77567ee6d5e.txt": "9b78d05f0cb3643c195613fe5c5819b4aa72a58c0eac3a638db5f65dc599a27f"
+  },
+  "revision": "89608670533a0cbb1a5bd8384cabe903b4984e3e0b48380814c26610e0e5df83"
+}
